@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="../Design.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="logo" href="../index.html">
+            <img src="../1.png" alt="Greening Plato logo">
+        </a>
+        <ul>
+            <li><a href="../index.html"><img src="../Icons/Home.svg" alt="Home"> Home</a></li>
+            <li><a href="About.html"><img src="../Icons/AboutUs.svg" alt="About Us"> About Us</a></li>
+            <li><a href="Project.html"><img src="../Icons/Proyekto.svg" alt="Proyekto"> Proyekto</a></li>
+            <li><a href="Accomplishment.html"><img src="../Icons/Accomplishment.svg" alt="Accomplishments"> Accomplishments</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Team Section -->
+        <section class="team-section">
+            <h1 class="animate-in">Our Team</h1>
+            <div class="team-grid">
+                <div class="team-member animate-in">
+                    <div class="member-image-wrapper">
+                        <img src="../Ash.jpeg" alt="Team member" class="member-image" data-name="Jojie R. Batiancila" data-position="Project Lead" onclick="openFullscreen(this)">
+                    </div>
+                    <h3 class="member-name">Jojie R. Batiancila</h3>
+                    <p class="member-position">Project Lead</p>
+                </div>
+
+                <div class="team-member animate-in">
+                    <div class="member-image-wrapper">
+                        <img src="../Surprised Pikachu.png" alt="Team member" class="member-image" data-name="Jerick Estimar" data-position="Co-Leader" onclick="openFullscreen(this)">
+                    </div>
+                    <h3 class="member-name">Jerick Estimar</h3>
+                    <p class="member-position">Co-Leader</p>
+                </div>
+
+                <div class="team-member animate-in">
+                    <div class="member-image-wrapper">
+                        <img src="../bulbasaur.jpeg" alt="Team member" class="member-image" data-name="Allia Leonida" data-position="Insert Here" onclick="openFullscreen(this)">
+                    </div>
+                    <h3 class="member-name">Allia Leonida</h3>
+                    <p class="member-position">Insert Here</p>
+                </div>
+
+                <div class="team-member animate-in">
+                    <div class="member-image-wrapper">
+                        <img src="../Char.jpeg" alt="Team member" class="member-image" data-name="Mabel Jane Pineda" data-position="Insert Here" onclick="openFullscreen(this)">
+                    </div>
+                    <h3 class="member-name">Mabel Jane Pineda</h3>
+                    <p class="member-position">Insert Here</p>
+                </div>
+
+                <div class="team-member animate-in">
+                    <div class="member-image-wrapper">
+                        <img src="../zzz.jpeg" alt="Team member" class="member-image" data-name="Emily Chen" data-position="Sustainability Officer" onclick="openFullscreen(this)">
+                    </div>
+                    <h3 class="member-name">Ruthymea Ogarte</h3>
+                    <p class="member-position">Insert Here</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Description Section -->
+        <section class="project-description-section">
+            <h2 class="animate-in">About The Greening Plato Project</h2>
+            
+            <h3 class="project-subheading">Introduction</h3>
+            <p class="animate-in">
+                The Greening Plato Program is a simple yet purposeful initiative designed to improve cleanliness, order, and responsibility in the CHMSU cafeteria. The project introduces a structured return rack system for used plates and utensils, supported by clear signages that guide students on proper returning and waste segregation. By addressing everyday hygiene concerns through an organized system, the program encourages students to practice discipline and shared responsibility, helping create a healthier and more efficient cafeteria environment.
+            </p>
+            
+            <h3 class="project-subheading">Why We Chose This Project</h3>
+            <p class="animate-in">
+                We chose this project because the problem it addresses is visible and experienced daily by both students and cafeteria staff. Improper placement of used plates, utensils, and food residue often leads to disorganization, unhygienic conditions, and added workload for staff. By adding signages alongside the return racks, the system becomes clearer and easier to follow, reducing confusion and promoting consistent behavior. The Greening Plato Program focuses on a practical, sustainable solution that students can immediately adopt, while supporting good governance, accountability, and health-conscious practices within the university.
+            </p>
+        </section>
+    </main>
+
+    <!-- Fullscreen Modal -->
+    <div id="fullscreenModal" class="fullscreen-modal" onclick="closeFullscreen()">
+        <span class="close-btn" onclick="event.stopPropagation(); closeFullscreen();">&times;</span>
+        <div class="modal-content">
+            <img id="fullscreenImage" src="" alt="Fullscreen view">
+            <div class="modal-info">
+                <h3 id="modalName"></h3>
+                <p id="modalPosition"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
